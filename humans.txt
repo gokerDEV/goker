@@ -1,11 +1,12 @@
 /* PERSON */
 Name: Göker Cebeci
-Known as: Goker
+Known as: goker
 Location: Edirne, Türkiye
 Website: https://gokercebeci.com/
+Profile: https://goker.me/goker
 
 /* SITE */
 Language: English, Turkish
-Standards: HTML5, CSS, JSON-LD
+Standards: HTML5, CSS, Schema.org JSON-LD
 Hosting: GitHub Pages
-Last update: 2026-09-07
+Last update: 2026-12-29

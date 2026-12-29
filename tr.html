@@ -1,177 +1,446 @@
 <!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Goker — Göker Cebeci | Bilgisayar Mühendisi, Araştırmacı ve Sanatçı</title>
-  <meta name="description" content="Goker, bilgisayar mühendisliği doktorasına ve Grafik Tasarım lisans derecesine sahip araştırmacı, geliştirici, üretken sanatçı ve fotoğrafçı Göker Cebeci'dir.">
-  <meta name="author" content="Göker Cebeci">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://gokercebeci.com/tr.html">
-  <link rel="alternate" hreflang="en" href="https://gokercebeci.com/">
-  <link rel="alternate" hreflang="tr" href="https://gokercebeci.com/tr.html">
-  <link rel="alternate" hreflang="x-default" href="https://gokercebeci.com/">
-  <link rel="icon" type="image/jpeg" href="profile.jpg">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="author" href="humans.txt">
-  <meta property="og:type" content="profile">
-  <meta property="og:url" content="https://gokercebeci.com/tr.html">
-  <meta property="og:title" content="Goker — Göker Cebeci">
-  <meta property="og:description" content="Goker'in resmî profil sayfası: doktoralı bilgisayar mühendisi, araştırmacı, geliştirici, grafik tasarımcı, üretken sanatçı ve fotoğrafçı.">
-  <meta property="og:image" content="https://gokercebeci.com/profile.jpg">
-  <meta property="og:image:alt" content="Goker — Göker Cebeci portresi">
-  <meta property="og:locale" content="tr_TR">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="profile:first_name" content="Göker">
-  <meta property="profile:last_name" content="Cebeci">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Goker — Göker Cebeci">
-  <meta name="twitter:description" content="Doktoralı bilgisayar mühendisi, araştırmacı, geliştirici, grafik tasarımcı, üretken sanatçı ve fotoğrafçı.">
-  <meta name="twitter:image" content="https://gokercebeci.com/profile.jpg">
-  <style>
-    :root { color-scheme: light; --paper:#f4f0e4; --ink:#191916; --muted:#5b594f; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace; }
-    main { width:min(920px,calc(100% - 32px)); margin:40px auto 64px; }
-    header { border:2px solid var(--ink); padding:24px; }
-    .identity { display:flex; align-items:center; gap:24px; }
-    .avatar { width:144px; height:144px; flex:0 0 144px; border:2px solid var(--ink); border-radius:50%; object-fit:cover; filter:grayscale(100%); }
-    nav { margin-bottom:16px; text-align:right; }
-    h1 { margin:0 0 8px; font-size:clamp(2rem,8vw,4.8rem); line-height:.95; letter-spacing:-.07em; }
-    h2 { margin:36px 0 10px; font-size:1rem; text-transform:uppercase; letter-spacing:.08em; }
-    p { max-width:76ch; }
-    .lede { margin:0; font-size:1.08rem; }
-    .label,.note,footer { color:var(--muted); }
-    .table-wrap { overflow-x:auto; }
-    table { width:100%; border-collapse:collapse; background:transparent; }
-    th,td { border:1px solid var(--ink); padding:10px 12px; text-align:left; vertical-align:top; }
-    th { width:24%; font-weight:700; }
-    a { color:inherit; text-decoration-thickness:1px; text-underline-offset:3px; }
-    a:hover,a:focus-visible { background:var(--ink); color:var(--paper); outline:2px solid var(--ink); }
-    ul { padding-left:22px; }
-    footer { margin-top:36px; padding-top:12px; border-top:2px solid var(--ink); font-size:.875rem; }
-    @media (max-width:600px) { main{margin-top:16px} header{padding:18px} .identity{align-items:flex-start;flex-direction:column}.avatar{width:112px;height:112px;flex-basis:112px} th,td{display:block;width:100%} td{border-top:0} }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>goker — Göker Cebeci | Bilgisayar Mühendisi, Araştırmacı ve Üretken Sanatçı</title>
+  <meta
+    name="description"
+    content="goker'in (Göker Cebeci) resmî profili: Bilgisayar Mühendisliği doktorası, Grafik Tasarım lisansı, yapay zekâ ve arama motorları araştırmacısı, açık kaynak geliştiricisi, üretken sanatçı ve fotoğrafçı."
+  />
+  <meta name="author" content="goker" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#f4f0e4" />
+  <link rel="canonical" href="https://gokercebeci.com/tr.html" />
+  <link rel="alternate" hreflang="en" href="https://gokercebeci.com/" />
+  <link rel="alternate" hreflang="tr" href="https://gokercebeci.com/tr.html" />
+  <link rel="alternate" hreflang="x-default" href="https://gokercebeci.com/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./profile.jpg" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="author" href="./humans.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/paper-mono" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="gokercebeci.com" />
+  <meta property="og:url" content="https://gokercebeci.com/tr.html" />
+  <meta property="og:title" content="goker — Göker Cebeci" />
+  <meta
+    property="og:description"
+    content="Bilgisayar Mühendisliği doktorası, Grafik Tasarım lisansı, araştırmacı, açık kaynak geliştiricisi, üretken sanatçı ve fotoğrafçı."
+  />
+  <meta property="og:image" content="https://gokercebeci.com/profile.jpg" />
+  <meta property="og:image:alt" content="goker — Göker Cebeci portresi" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="profile:first_name" content="Göker" />
+  <meta property="profile:last_name" content="Cebeci" />
+  <meta property="profile:username" content="goker" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@gokerDEV" />
+  <meta name="twitter:creator" content="@gokerDEV" />
+  <meta name="twitter:title" content="goker — Göker Cebeci" />
+  <meta
+    name="twitter:description"
+    content="Bilgisayar Mühendisliği doktorası, Grafik Tasarım lisansı, araştırmacı, açık kaynak geliştiricisi, üretken sanatçı ve fotoğrafçı."
+  />
+  <meta name="twitter:image" content="https://gokercebeci.com/profile.jpg" />
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "@id": "https://gokercebeci.com/tr.html#profile",
-    "url": "https://gokercebeci.com/tr.html",
-    "name": "Goker — Göker Cebeci",
-    "description": "Goker adıyla tanınan Göker Cebeci'nin resmî profil sayfası.",
-    "inLanguage": "tr",
-    "dateModified": "2026-09-07",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://gokercebeci.com/#goker",
-      "name": "Göker Cebeci",
-      "givenName": "Göker",
-      "familyName": "Cebeci",
-      "alternateName": ["Goker", "Goker Cebeci", "gokerDEV", "edirnerider"],
-      "url": "https://gokercebeci.com/",
-      "image": "https://gokercebeci.com/profile.jpg",
-      "description": "Goker; bilgisayar mühendisliği doktorasına ve Grafik Tasarım lisans derecesine sahip araştırmacı, geliştirici, üretken sanatçı ve fotoğrafçı Göker Cebeci'dir.",
-      "jobTitle": ["Bilgisayar Mühendisi", "Araştırmacı", "Geliştirici", "Üretken Sanatçı"],
-      "hasCredential": [
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "Doktora", "name": "Bilgisayar Mühendisliği Doktorası" },
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "Lisans", "name": "Grafik Tasarım Lisans Derecesi" },
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "Ön lisans", "name": "Fotoğrafçılık Ön Lisans Derecesi" },
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "Ön lisans", "name": "Tarım Ön Lisans Derecesi" }
-      ],
-      "homeLocation": { "@type": "Place", "name": "Edirne, Türkiye" },
-      "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "Yıldız Teknik Üniversitesi" },
-        { "@type": "CollegeOrUniversity", "name": "Trakya Üniversitesi" },
-        { "@type": "CollegeOrUniversity", "name": "Anadolu Üniversitesi" }
-      ],
-      "knowsAbout": ["Yapay zekâ", "Makine öğrenmesi", "Derin öğrenme", "Bilgi erişimi", "Arama motoru sıralaması", "Web erişilebilirliği", "Yazılım mühendisliği", "Üretken sanat", "Grafik tasarım", "Fotoğrafçılık"],
-      "sameAs": [
-        "https://goker.me/goker", "https://goker.dev/goker", "https://goker.art/goker", "https://goker.in/goker",
-        "https://github.com/gokerDEV", "https://gitlab.com/goker", "https://codeberg.org/goker", "https://codepen.io/goker",
-        "https://www.npmjs.com/~goker", "https://pypi.org/user/goker/", "https://jsr.io/@goker", "https://huggingface.co/goker",
-        "https://stackoverflow.com/users/440140/goker", "https://dev.to/gokerDEV", "https://medium.com/@gokerDEV", "https://www.producthunt.com/@gokerDEV",
-        "https://www.linkedin.com/in/gokercebeci/", "https://orcid.org/0000-0002-1853-6538", "https://scholar.google.com/citations?user=jvCzD28AAAAJ&hl=en",
-        "https://www.scopus.com/authid/detail.uri?authorId=57215312716", "https://www.webofscience.com/wos/author/record/MIJ-8707-2025", "https://yildiz.academia.edu/goker",
-        "https://behance.com/gokerART", "https://dribbble.com/goker", "https://thenounproject.com/goker", "https://500px.com/goker",
-        "https://www.myminifactory.com/users/goker", "https://www.pinterest.com/gokerART", "https://www.facebook.com/goker.art",
-        "https://instagram.com/goker.art", "https://instagram.com/gokerGAME", "https://youtube.com/@gokerDEV", "https://youtube.com/@gokerART",
-        "https://youtube.com/@gokerLIVE", "https://twitter.com/gokerDEV", "https://twitter.com/gokerART", "https://twitter.com/gokerGAME",
-        "https://vimeo.com/gokerART", "https://steamcommunity.com/id/gokerGAME", "https://etsy.com/shop/goker", "https://www.buymeacoffee.com/goker"
-      ]
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gokercebeci.com/#website",
+        "url": "https://gokercebeci.com/",
+        "name": "goker — Göker Cebeci",
+        "inLanguage": ["en", "tr"],
+        "publisher": { "@id": "https://gokercebeci.com/#goker" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kodkafa.com/#organization",
+        "name": "KODKAFA",
+        "url": "https://kodkafa.com",
+        "logo": "https://kodkafa.com/logo.png"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://gokercebeci.com/tr.html#profile",
+        "url": "https://gokercebeci.com/tr.html",
+        "name": "goker — Göker Cebeci",
+        "description": "goker adıyla tanınan Göker Cebeci'nin resmî profil sayfası.",
+        "inLanguage": "tr",
+        "isPartOf": { "@id": "https://gokercebeci.com/#website" },
+        "dateCreated": "2026-09-07",
+        "dateModified": "2026-12-29",
+        "mainEntity": { "@id": "https://gokercebeci.com/#goker" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://gokercebeci.com/#goker",
+        "name": "Göker Cebeci",
+        "givenName": "Göker",
+        "familyName": "Cebeci",
+        "alternateName": ["goker", "Goker", "Göker", "Goker Cebeci", "gokerDEV", "edirnerider"],
+        "url": "https://gokercebeci.com/",
+        "mainEntityOfPage": "https://goker.me/goker",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://gokercebeci.com/profile.jpg",
+          "caption": "goker — Göker Cebeci portresi"
+        },
+        "description": "Bilgisayar Mühendisliği doktorası, Grafik Tasarım lisansı, Fotoğrafçılık ve Tarım Bilimleri ön lisanslarına sahip mühendis, tasarımcı, araştırmacı ve üretken sanatçı.",
+        "jobTitle": [
+          "Bilgisayar Mühendisi",
+          "Araştırmacı",
+          "Üretken Yazılımcı",
+          "Üretken Sanatçı",
+          "Grafik Tasarımcı"
+        ],
+        "worksFor": { "@id": "https://kodkafa.com/#organization" },
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "Doktora", "name": "Bilgisayar Mühendisliği Doktorası" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "Lisans", "name": "Grafik Tasarım Lisans Derecesi" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "Ön lisans", "name": "Fotoğrafçılık Ön Lisans Derecesi" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "Ön lisans", "name": "Tarım Bilimleri Ön Lisans Derecesi" }
+        ],
+        "address": { "@type": "PostalAddress", "addressLocality": "Edirne", "addressCountry": "TR" },
+        "homeLocation": { "@type": "Place", "name": "Edirne, Türkiye" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Yıldız Teknik Üniversitesi" },
+          { "@type": "CollegeOrUniversity", "name": "Trakya Üniversitesi" },
+          { "@type": "CollegeOrUniversity", "name": "Anadolu Üniversitesi" }
+        ],
+        "knowsLanguage": ["Turkish", "English"],
+        "knowsAbout": [
+          "Yapay Zekâ",
+          "Makine Öğrenmesi",
+          "Derin Öğrenme",
+          "Bilgi Erişimi",
+          "Arama Motoru Sıralaması",
+          "Web Erişilebilirliği",
+          "Yazılım Mühendisliği",
+          "Açık Kaynak Yazılım",
+          "Üretken Sanat",
+          "Grafik Tasarım",
+          "Fotoğrafçılık"
+        ],
+        "sameAs": [
+          "https://goker.me/goker",
+          "https://goker.dev/goker",
+          "https://goker.art/goker",
+          "https://goker.in/goker",
+          "https://ui.goker.dev",
+          "https://tavla.be",
+          "https://github.com/gokerDEV",
+          "https://gitlab.com/goker",
+          "https://codeberg.org/goker",
+          "https://codepen.io/goker",
+          "https://www.npmjs.com/~goker",
+          "https://pypi.org/user/goker/",
+          "https://jsr.io/@goker",
+          "https://huggingface.co/goker",
+          "https://stackoverflow.com/users/440140/goker",
+          "https://dev.to/gokerDEV",
+          "https://medium.com/@gokerDEV",
+          "https://www.producthunt.com/@gokerDEV",
+          "https://www.linkedin.com/in/gokercebeci/",
+          "https://orcid.org/0000-0002-1853-6538",
+          "https://scholar.google.com/citations?user=jvCzD28AAAAJ&hl=en",
+          "https://www.scopus.com/authid/detail.uri?authorId=57215312716",
+          "https://www.webofscience.com/wos/author/record/MIJ-8707-2025",
+          "https://yildiz.academia.edu/goker",
+          "https://behance.com/gokerART",
+          "https://dribbble.com/goker",
+          "https://thenounproject.com/goker",
+          "https://500px.com/goker",
+          "https://www.myminifactory.com/users/goker",
+          "https://www.pinterest.com/gokerART",
+          "https://www.facebook.com/goker.art",
+          "https://instagram.com/goker.art",
+          "https://instagram.com/gokerGAME",
+          "https://youtube.com/@gokerDEV",
+          "https://youtube.com/@gokerART",
+          "https://youtube.com/@gokerLIVE",
+          "https://twitter.com/gokerDEV",
+          "https://twitter.com/gokerART",
+          "https://twitter.com/gokerGAME",
+          "https://vimeo.com/gokerART",
+          "https://steamcommunity.com/id/gokerGAME",
+          "https://etsy.com/shop/goker",
+          "https://www.buymeacoffee.com/goker"
+        ]
+      }
+    ]
   }
   </script>
 </head>
 <body>
-  <main>
-    <nav aria-label="Dil"><a href="./" hreflang="en" lang="en">EN</a> / <strong>TR</strong></nav>
-    <header>
-      <div class="identity">
-        <img class="avatar" src="profile.jpg" width="144" height="144" alt="Goker — Göker Cebeci portresi">
-        <div>
-          <div class="label">KİŞİ / RESMÎ PROFİL</div>
-          <h1>Goker</h1>
-          <p class="lede"><strong>Göker Cebeci</strong>, bilgisayar mühendisliği doktorasına ve Grafik Tasarım lisans derecesine sahip bir bilgisayar mühendisidir. İnternette <strong>Goker</strong> adıyla tanınır.</p>
+  <header class="site-header">
+    <div class="frame-band">
+      <div class="frame-inner has-dots header-bar">
+        <div class="brand-group">
+          <a href="./tr.html">gokercebeci.com</a>
+          <span class="brand-sep">/</span>
+          <span class="brand-sub">resmî profil</span>
         </div>
+        <nav class="header-actions" aria-label="Dil ve tema">
+          <a class="pill-link" href="./" hreflang="en" lang="en">EN</a>
+          <a class="pill-link" href="./tr.html" aria-current="page" hreflang="tr" lang="tr">TR</a>
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Temayı değiştir"></button>
+        </nav>
       </div>
-    </header>
-
-    <h2>Kimlik</h2>
-    <div class="table-wrap">
-      <table aria-label="Goker kimlik kartı">
-        <tbody>
-          <tr><th scope="row">Tam adı</th><td>Göker Cebeci</td></tr>
-          <tr><th scope="row">Bilinen adları</th><td>Goker / Göker / gokerDEV / edirnerider</td></tr>
-          <tr><th scope="row">Çalışma alanları</th><td>Bilgisayar mühendisliği, yapay zekâ, bilgi erişimi, yazılım, tasarım, üretken sanat ve fotoğrafçılık</td></tr>
-          <tr><th scope="row">Eğitim</th><td>Bilgisayar Mühendisliği doktorası; Grafik Tasarım lisans derecesi; Fotoğrafçılık ön lisans derecesi; Tarım ön lisans derecesi</td></tr>
-          <tr><th scope="row">Konum</th><td>Edirne, Türkiye</td></tr>
-          <tr><th scope="row">Diller</th><td>Türkçe / İngilizce</td></tr>
-        </tbody>
-      </table>
     </div>
+  </header>
 
-    <h2>Goker hakkında</h2>
-    <p>Göker Cebeci, çalışmalarını internette <strong>Goker</strong> adıyla yayımlar. <strong>Bilgisayar Mühendisliği alanında doktora</strong>, <strong>Grafik Tasarım alanında lisans</strong>, <strong>Fotoğrafçılık</strong> ve <strong>Tarım</strong> alanlarında ön lisans derecelerine sahiptir. Çalışmaları araştırma, kod, görsel sistemler ve fotoğrafçılık arasında ilerler. Konular değişse de yöntemi aynıdır: bir sistemi incelemek, yapısını görünür kılmak ve test edilebilen, yeniden kullanılabilen veya deneyimlenebilen bir şey üretmek.</p>
-    <p>Goker'in akademik araştırmaları makine öğrenmesi, bilgi erişimi ve arama motorlarının davranışlarına odaklanır. Anlamsal ilgililik, teknik performans, erişilebilirlik ve arayüz tasarımının sıralama ile gezinme üzerindeki etkilerini araştırır. Aynı zamanda yeniden üretilebilir araştırma araçları, veri kümeleri ve uygulamalı yapay zekâ sistemleri geliştirir.</p>
-    <p>Sanatçı ve tasarımcı olarak Goker, kod ile kavramın kesiştiği alanda çalışır. Üretken projelerinde yapay zekâyı, sanat tarihini ve kural tabanlı sistemleri yaratıcı malzeme olarak kullanır. Fotoğraf çalışmaları ise ruh hâli, bellek ve imgelerin taşıdığı duygusal anlatılar üzerine daha kişisel bir çizgide ilerler.</p>
-    <p>Edirne'de kuşaklardır ailesine ait olan bir evde; yoğun bir bahçe, hayvanlar ve devam eden pratik deneylerle çevrili biçimde yaşar ve çalışır. Bu ortam, teknik ve yaratıcı çalışmalarını süreklilik gösteren bir kendin-yap yaklaşımıyla birleştirir: üret, gözlemle, onar ve yeniden kur.</p>
+  <div class="frame-band main-wrap">
+    <main class="frame-inner has-dots page">
+      <section class="hero-card" aria-label="Resmî kimlik">
+        <img
+          class="avatar"
+          src="./profile.jpg"
+          width="136"
+          height="136"
+          alt="goker — Göker Cebeci portresi"
+          fetchpriority="high"
+        />
+        <div>
+          <div class="eyebrow">
+            <span class="tag">Kişi · Resmî Kayıt</span>
+            <span>Edirne, Türkiye</span>
+            <span>Doktora · Grafik Tasarım · Üretken Sanat</span>
+          </div>
+          <h1>goker</h1>
+          <p class="lede">
+            <strong>Göker Cebeci</strong> — mühendis, tasarımcı, araştırmacı, açık kaynak geliştiricisi ve bazen de
+            klavyesinde kedisiyle orman gibi bir bahçede çalışan biri. İnternette çalışmalarını <strong>goker</strong>
+            adıyla yayımlar.
+          </p>
+          <div class="hero-links">
+            <a class="pill-btn is-primary" href="https://goker.me/goker" rel="me">goker.me/goker</a>
+            <a class="pill-btn" href="https://ui.goker.dev" rel="me">ui.goker.dev</a>
+            <a class="pill-btn" href="https://github.com/gokerDEV" rel="me">GitHub</a>
+            <a class="pill-btn" href="https://orcid.org/0000-0002-1853-6538" rel="me">ORCID</a>
+          </div>
+        </div>
+      </section>
 
-    <h2>İnternette Goker</h2>
-    <div class="table-wrap">
-      <table aria-label="Goker internet siteleri">
-        <thead><tr><th>Site</th><th>İçerik</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><a href="https://goker.me/" rel="me">goker.me</a></th><td>Goker'in kişisel projeleri, notları ve yazıları.</td></tr>
-          <tr><th scope="row"><a href="https://goker.dev/" rel="me">goker.dev</a></th><td>Akademik araştırmalar, yayınlar, açık kaynak kodlar, makine öğrenmesi modelleri ve veri kümeleri.</td></tr>
-          <tr><th scope="row"><a href="https://goker.art/" rel="me">goker.art</a></th><td>Üretken sanat, sanat yazıları ve yapay zekâ ile görsel kültürü buluşturan projeler.</td></tr>
-          <tr><th scope="row"><a href="https://goker.in/" rel="me">goker.in</a></th><td>Fotoğrafçılık ve uzun soluklu kişisel <em>Moods</em> projesi.</td></tr>
-        </tbody>
-      </table>
+      <section aria-labelledby="identity-heading">
+        <div class="section-label">
+          <h2 id="identity-heading">Kimlik</h2>
+        </div>
+        <div class="table-wrap">
+          <table aria-label="goker kimlik kartı">
+            <tbody>
+              <tr><th scope="row">Tam adı</th><td>Göker Cebeci</td></tr>
+              <tr><th scope="row">Bilinen adları</th><td>goker · Göker · gokerDEV · edirnerider</td></tr>
+              <tr><th scope="row">Çalışma alanları</th><td>Bilgisayar mühendisliği, yapay zekâ, derin öğrenme, bilgi erişimi, web erişilebilirliği, açık kaynak yazılım, grafik tasarım, üretken sanat ve fotoğrafçılık</td></tr>
+              <tr><th scope="row">Eğitim</th><td>Bilgisayar Mühendisliği doktorası; Grafik Tasarım lisans derecesi; Fotoğrafçılık ve Tarım Bilimleri ön lisans dereceleri</td></tr>
+              <tr><th scope="row">Konum</th><td>Edirne, Türkiye</td></tr>
+              <tr><th scope="row">Diller</th><td>Türkçe · İngilizce</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="about-heading">
+        <div class="section-label">
+          <h2 id="about-heading">goker Hakkında</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Göker Cebeci, çalışmalarını internette <strong>goker</strong> adıyla yayımlar.
+            <strong>Bilgisayar Mühendisliği doktorasının</strong> yanında <strong>Grafik Tasarım</strong>,
+            <strong>Fotoğrafçılık</strong> ve <strong>Tarım Bilimleri</strong> derecelerine sahiptir. Yolu doğrusal
+            olmadı ama merakı hep sabit kaldı: bir sistemi incelemek, yapısını görünür kılmak ve test edilebilen,
+            yeniden kullanılabilen veya deneyimlenebilen bir şey üretmek.
+          </p>
+          <p>
+            Akademik araştırmaları makine öğrenmesi, bilgi erişimi, web erişilebilirliği ve arama motorlarının
+            anlamsal ilgililik, teknik performans ile arayüz engellerini nasıl değerlendirdiği üzerine odaklanır.
+            Yayın ve veri kümelerinin yanı sıra sıfır bağımlılıklı açık kaynak Web Component'ler ve uygulamalı yapay
+            zekâ araçları geliştirir.
+          </p>
+          <p>
+            Üretken sanatçı ve tasarımcı olarak kod ile kavramın kesiştiği yerde çalışır; algoritmaları, sanat tarihini
+            ve kural tabanlı sistemleri yaratıcı malzeme olarak kullanır. Fotoğraf çalışmaları ise ruh hâli, bellek ve
+            imgelerin taşıdığı dingin duygusal anlatılara odaklanır.
+          </p>
+          <p>
+            Klavyenin ötesinde, Edirne'de kuşaklardır ailesine ait olan bir evde; kediler, köpekler, tavuklar, koi
+            balıkları, kaplumbağalar ve gececi bir kirpiyle dolu yoğun bir bahçede yaşar ve çalışır — kod, kavram ve
+            kompostu üret, gözlemle, onar ve yeniden kur yaklaşımıyla birleştirir.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="corners-heading">
+        <div class="section-label">
+          <h2 id="corners-heading">İnternetteki Köşeleri</h2>
+        </div>
+        <div class="card-grid">
+          <a class="mini-card" href="https://goker.me/" rel="me">
+            <span class="mini-card-title">goker.me</span>
+            <span class="mini-card-desc">Notlar, fikirler, deneyler, yazılar ve bitmemiş yolculuklar.</span>
+          </a>
+          <a class="mini-card" href="https://goker.dev/" rel="me">
+            <span class="mini-card-title">goker.dev</span>
+            <span class="mini-card-desc">Akademik araştırmalar, yayınlar, açık kaynak kodlar, modeller ve veri kümeleri.</span>
+          </a>
+          <a class="mini-card" href="https://goker.art/" rel="me">
+            <span class="mini-card-title">goker.art</span>
+            <span class="mini-card-desc">Üretken sanat, görsel deneyler, tasarım yazıları ve yaratıcı araçlar.</span>
+          </a>
+          <a class="mini-card" href="https://goker.in/" rel="me">
+            <span class="mini-card-title">goker.in</span>
+            <span class="mini-card-desc">Dijital arşiv, fotoğrafçılık ve uzun soluklu kişisel <em>Moods</em> projesi.</span>
+          </a>
+          <a class="mini-card" href="https://ui.goker.dev/" rel="me">
+            <span class="mini-card-title">ui.goker.dev</span>
+            <span class="mini-card-desc"><em>The Return of the Living Dead</em> — sıfır bağımlılıklı UI registry ve diriltilen açık kaynak araçlar.</span>
+          </a>
+          <a class="mini-card" href="https://tavla.be/" rel="me">
+            <span class="mini-card-title">tavla.be</span>
+            <span class="mini-card-desc">Yan proje: gerçek zamanlı sosyal masa oyunu ve tavla platformu.</span>
+          </a>
+          <a class="mini-card" href="https://goker.art/natal" rel="me">
+            <span class="mini-card-title">nataly</span>
+            <span class="mini-card-desc">Yan proje: hassas Python astrolojik doğum haritası kütüphanesi.</span>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="profiles-heading">
+        <div class="section-label">
+          <h2 id="profiles-heading">Doğrulanmış Profiller</h2>
+        </div>
+        <div class="table-wrap">
+          <table aria-label="goker doğrulanmış profilleri">
+            <tbody>
+              <tr>
+                <th scope="row">Akademik</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://orcid.org/0000-0002-1853-6538" rel="me">ORCID</a>
+                    <a href="https://scholar.google.com/citations?user=jvCzD28AAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+                    <a href="https://www.scopus.com/authid/detail.uri?authorId=57215312716" rel="me">Scopus</a>
+                    <a href="https://www.webofscience.com/wos/author/record/MIJ-8707-2025" rel="me">Web of Science</a>
+                    <a href="https://yildiz.academia.edu/goker" rel="me">Academia.edu</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Kod ve Paketler</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://github.com/gokerDEV" rel="me">GitHub</a>
+                    <a href="https://gitlab.com/goker" rel="me">GitLab</a>
+                    <a href="https://codeberg.org/goker" rel="me">Codeberg</a>
+                    <a href="https://codepen.io/goker" rel="me">CodePen</a>
+                    <a href="https://www.npmjs.com/~goker" rel="me">npm</a>
+                    <a href="https://jsr.io/@goker" rel="me">JSR</a>
+                    <a href="https://pypi.org/user/goker/" rel="me">PyPI</a>
+                    <a href="https://huggingface.co/goker" rel="me">Hugging Face</a>
+                    <a href="https://stackoverflow.com/users/440140/goker" rel="me">Stack Overflow</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Mesleki</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://www.linkedin.com/in/gokercebeci/" rel="me">LinkedIn</a>
+                    <a href="https://dev.to/gokerDEV" rel="me">DEV Community</a>
+                    <a href="https://medium.com/@gokerDEV" rel="me">Medium</a>
+                    <a href="https://www.producthunt.com/@gokerDEV" rel="me">Product Hunt</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Sanat ve Tasarım</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://behance.com/gokerART" rel="me">Behance</a>
+                    <a href="https://dribbble.com/goker" rel="me">Dribbble</a>
+                    <a href="https://thenounproject.com/goker" rel="me">Noun Project</a>
+                    <a href="https://500px.com/goker" rel="me">500px</a>
+                    <a href="https://www.myminifactory.com/users/goker" rel="me">MyMiniFactory</a>
+                    <a href="https://www.pinterest.com/gokerART" rel="me">Pinterest</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Sosyal ve Video</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://www.facebook.com/goker.art" rel="me">Facebook</a>
+                    <a href="https://instagram.com/goker.art" rel="me">Instagram / goker.art</a>
+                    <a href="https://instagram.com/gokerGAME" rel="me">Instagram / gokerGAME</a>
+                    <a href="https://twitter.com/gokerDEV" rel="me">X / gokerDEV</a>
+                    <a href="https://twitter.com/gokerART" rel="me">X / gokerART</a>
+                    <a href="https://twitter.com/gokerGAME" rel="me">X / gokerGAME</a>
+                    <a href="https://youtube.com/@gokerDEV" rel="me">YouTube / gokerDEV</a>
+                    <a href="https://youtube.com/@gokerART" rel="me">YouTube / gokerART</a>
+                    <a href="https://youtube.com/@gokerLIVE" rel="me">YouTube / gokerLIVE</a>
+                    <a href="https://vimeo.com/gokerART" rel="me">Vimeo</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Destek ve Diğer</th>
+                <td>
+                  <div class="profile-links">
+                    <a href="https://github.com/sponsors/gokerDEV" rel="me">GitHub Sponsors</a>
+                    <a href="https://www.buymeacoffee.com/goker" rel="me">Buy Me a Coffee</a>
+                    <a href="https://steamcommunity.com/id/gokerGAME" rel="me">Steam</a>
+                    <a href="https://etsy.com/shop/goker" rel="me">Etsy</a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="note">
+        goker (Göker Cebeci) için resmî kimlik kaydı · goker.me/goker ile senkronize · Son güncelleme: 29 Aralık 2026.
+      </p>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="frame-band">
+      <div class="frame-inner footer-network">
+        <div class="footer-brand">
+          <a class="goker-logo-link" href="https://goker.dev" rel="me" aria-label="goker">
+            <svg class="goker-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546.34 278.08" role="img" aria-label="goker">
+              <path d="M267,87.29c-2.26-42.46-36.85-75.14-77.25-73C165.13,15.61,144,29.61,131.81,50,117.56,29.17,94.43,16.2,69,17.55,28.62,19.7-2.22,57.25.13,101.41s37,78.23,77.4,76.08a68.83,68.83,0,0,0,41.83-17.27c3.26,12,7.37,23.3,11.56,35.42a5.16,5.16,0,0,1-1.46,5.55c-15.6,13.77-48.9,41.5-59.78,53.09-21.76,22.19-26.52,34.62,8,11.22,24-15.08,51.33-29.7,70.7-47.9,11.18-9.4,10.18-21.07,4.71-33.39-5.91-12.11-9.31-24.05-11.25-39.17,14.24,15.2,34.34,24.19,56.15,23C238.38,165.92,269.3,129.76,267,87.29ZM73.32,152.66c-28,0-50.72-24.89-50.72-55.6s22.71-55.6,50.72-55.6S124,66.36,124,97.06,101.33,152.66,73.32,152.66Zm121.8-7c-27.77,0-50.29-23.86-50.29-53.28S167.35,39.1,195.12,39.1,245.4,63,245.4,92.38,222.89,145.66,195.12,145.66Z" />
+              <path class="logo-wordmark" d="M545.71,38.65c-12.37-33.33-59.26-49.13-81.64-14.43C459.94,7.15,440-2.3,422.73.48c-20.79,3-37,18.35-45.52,35.67-14.28,29.3-9.63,66.47,13.7,90.35h0c-18.81,14.76-38.63,5.66-50.77-12a142.46,142.46,0,0,1-17.48-32.09c-2.76-2.65-7.53-3.82-10.22-4.2C320.57,58.4,340,33,352.83,23.09c9.69-8.62,19-14.67,20.13-17.78C372.28,0,354.66,7.18,345.48,12c-22.71,11.6-43.51,32-54.2,53.59-3.16-13.15-5.15-27.75-11.33-40-1.17-2.29-3.52-4.79-5.65-5.59-4.06-1.52-9.08-1.12-12.13,1.06-3.5,2.49-5.52,7-4,10.91,17.85,47,13.89,94.64,13,111.39a12.07,12.07,0,0,0,11.7,12.47l.42,0A12.28,12.28,0,0,0,296.1,145c1.27-13.63,3.51-31.28,7.57-44.31,18.62,43.3,60.5,78.59,106.2,41.72C425.79,153.1,445.73,158.33,465,158c17.45-1.66,30.19-13.14,24-30.45-13-28.17-23.87-129.4,34.38-98.46C529.32,30.58,550.23,53.6,545.71,38.65Zm-137.55,70.7a55.08,55.08,0,0,1-13.55-28.11,62.66,62.66,0,0,1,3.49-31.45c3.64-9.22,10.48-18,19.28-22.81,10-6.23,25.54-3.56,23.23,9.9-.73,10.64-5.49,22-10,32.35C424.51,83.14,417.52,97.26,408.16,109.35ZM462,134.46c-12.14-.68-24.72-3.34-35-9.58,11.44-14.44,19.65-30.75,26.84-47.37C454.67,96.67,458,116,465,133.9,464,134.12,463,134.31,462,134.46Z" />
+              <circle data-pupil="left" class="pupil" cx="74.3" cy="96.5" r="15.7" />
+              <circle data-pupil="right" class="pupil" cx="195.1" cy="92.4" r="15.7" />
+            </svg>
+          </a>
+          <span class="footer-meta">goker · Edirne, Türkiye</span>
+        </div>
+        <nav class="network-nav" aria-label="goker ağı">
+          <a href="https://goker.me" rel="me">gokerME</a>
+          <a href="https://goker.dev" rel="me">gokerDEV</a>
+          <a href="https://goker.art" rel="me">gokerART</a>
+          <a href="https://goker.in" rel="me">gokerIN</a>
+          <a href="https://ui.goker.dev" rel="me">ui.goker.dev</a>
+        </nav>
+      </div>
     </div>
+  </footer>
 
-    <h2>Profiller</h2>
-    <div class="table-wrap">
-      <table aria-label="Goker sosyal ve mesleki profilleri">
-        <thead><tr><th>Alan</th><th>Profiller</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Akademik</th><td><a href="https://orcid.org/0000-0002-1853-6538" rel="me">ORCID</a> · <a href="https://scholar.google.com/citations?user=jvCzD28AAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=57215312716" rel="me">Scopus</a> · <a href="https://www.webofscience.com/wos/author/record/MIJ-8707-2025" rel="me">Web of Science</a> · <a href="https://yildiz.academia.edu/goker" rel="me">Academia.edu</a></td></tr>
-          <tr><th scope="row">Kod</th><td><a href="https://github.com/gokerDEV" rel="me">GitHub</a> · <a href="https://gitlab.com/goker" rel="me">GitLab</a> · <a href="https://codeberg.org/goker" rel="me">Codeberg</a> · <a href="https://codepen.io/goker" rel="me">CodePen</a> · <a href="https://www.npmjs.com/~goker" rel="me">npm</a> · <a href="https://pypi.org/user/goker/" rel="me">PyPI</a> · <a href="https://jsr.io/@goker" rel="me">JSR</a> · <a href="https://huggingface.co/goker" rel="me">Hugging Face</a> · <a href="https://stackoverflow.com/users/440140/goker" rel="me">Stack Overflow</a></td></tr>
-          <tr><th scope="row">Mesleki</th><td><a href="https://www.linkedin.com/in/gokercebeci/" rel="me">LinkedIn</a> · <a href="https://dev.to/gokerDEV" rel="me">DEV Community</a> · <a href="https://medium.com/@gokerDEV" rel="me">Medium</a> · <a href="https://www.producthunt.com/@gokerDEV" rel="me">Product Hunt</a></td></tr>
-          <tr><th scope="row">Sanat ve tasarım</th><td><a href="https://behance.com/gokerART" rel="me">Behance</a> · <a href="https://dribbble.com/goker" rel="me">Dribbble</a> · <a href="https://thenounproject.com/goker" rel="me">Noun Project</a> · <a href="https://500px.com/goker" rel="me">500px</a> · <a href="https://www.myminifactory.com/users/goker" rel="me">MyMiniFactory</a> · <a href="https://www.pinterest.com/gokerART" rel="me">Pinterest</a></td></tr>
-          <tr><th scope="row">Sosyal</th><td><a href="https://www.facebook.com/goker.art" rel="me">Facebook / goker.art</a> · <a href="https://instagram.com/goker.art" rel="me">Instagram / goker.art</a> · <a href="https://instagram.com/gokerGAME" rel="me">Instagram / gokerGAME</a><br><a href="https://twitter.com/gokerDEV" rel="me">X / gokerDEV</a> · <a href="https://twitter.com/gokerART" rel="me">X / gokerART</a> · <a href="https://twitter.com/gokerGAME" rel="me">X / gokerGAME</a></td></tr>
-          <tr><th scope="row">Video</th><td><a href="https://youtube.com/@gokerDEV" rel="me">YouTube / gokerDEV</a> · <a href="https://youtube.com/@gokerART" rel="me">YouTube / gokerART</a> · <a href="https://youtube.com/@gokerLIVE" rel="me">YouTube / gokerLIVE</a> · <a href="https://vimeo.com/gokerART" rel="me">Vimeo</a></td></tr>
-          <tr><th scope="row">Diğer</th><td><a href="https://steamcommunity.com/id/gokerGAME" rel="me">Steam</a> · <a href="https://etsy.com/shop/goker" rel="me">Etsy</a> · <a href="https://www.buymeacoffee.com/goker" rel="me">Buy Me a Coffee</a></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p class="note">Bu sayfa Goker ve Göker Cebeci için resmî kimlik kaydıdır. Alanlara özgü çalışmalar yukarıda listelenen sitelerde yayımlanmaya devam eder.</p>
-
-    <footer>
-      <div>Goker / Göker Cebeci</div>
-      <div>Son güncelleme: 7 Eylül 2026</div>
-    </footer>
-  </main>
+  <script src="./site.js" defer></script>
 </body>
 </html>
