@@ -1,7 +1,6 @@
 /* PERSON */
 Name: Göker Cebeci
 Known as: goker
-Location: Edirne, Türkiye
 Website: https://gokercebeci.com/
 Profile: https://goker.me/goker
 
