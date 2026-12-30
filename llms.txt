@@ -1,0 +1,23 @@
+# Goker Cebeci (`goker` · `@gokerDEV`)
+
+> Machine-readable identity card for Goker Cebeci, PhD. Primary public domains: goker.dev, goker.me, goker.art, goker.in, ui.goker.dev, gnostica.ai, and kodkafa.com.
+
+- **Full Name**: Goker Cebeci (`Göker Cebeci`)
+- **Primary Handle**: `goker` / `@gokerDEV`
+- **Role**: Co-Founder & CTO at [Gnostica AI](https://gnostica.ai) (`@gnosticaAI`); Creator of [KODKAFA](https://kodkafa.com) (`@kodkafa`)
+- **Education**: PhD in Computer Engineering (Yildiz Technical University); BA in Graphic Design; AS in Photography; AS in Agricultural Sciences
+- **Focus**: System architecture, automated AI & 3D MRI neuroimaging pipelines, web accessibility & 100% Lighthouse technical quality, zero-dependency open-source software, generative art, and photography
+
+## Primary Web Properties
+
+- **GitHub**: https://github.com/gokerDEV
+- **Engineering & Research**: https://goker.dev
+- **Personal Hub & Canonical Profile**: https://goker.me (https://goker.me/goker)
+- **Gnostica AI**: https://gnostica.ai (https://github.com/gnosticaAI)
+- **Zero-Dependency UI Registry**: https://ui.goker.dev
+- **KODKAFA Open-Source Tooling**: https://kodkafa.com (https://github.com/kodkafa)
+- **Generative Art & Studios**: https://goker.art
+- **Photography**: https://goker.in
+- **LinkedIn**: https://www.linkedin.com/in/gokercebeci/
+- **ORCID**: https://orcid.org/0000-0002-1853-6538
+- **Google Scholar**: https://scholar.google.com/citations?user=jvCzD28AAAAJ&hl=en
